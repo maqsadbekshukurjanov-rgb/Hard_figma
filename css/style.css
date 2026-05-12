@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+
+.box_model{
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+    padding-top: 20px;
+}
+
+
+.box1{
+    display: flex;
+    gap: 40px;
+    text-decoration: none;
+
+}
+
+.box1 a{
+    color: white;
+}
+
+.Impotant_Box{
+    background-color: black;
+    height: 10vh;
+}
+
+.btn{
+    padding: 15px;
+    background-color: #00B4DC;
+    border: none;
+    color: white;
+    border-radius: 30px;
+}
+
+
+.input{
+    padding: 10px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+}
+
+.page1{
+    background: linear-gradient(to right, rgb(113, 110, 110),black);
+}
+
+.heading1{
+    position: absolute;
+    padding-top: 200px;
+    padding-left: 200px;
+}
+
+.sup{
+    color: gray;
+}
+
+.images{
+    padding-left: 900px;
+}
+
+.sed{
+    color: white;
+    font-size: 25px;
+    position: absolute;
+    top: 340px;
+    left: 200px;
+}
+
+.btn_btn{
+    padding: 15px;
+    position: absolute;
+    top: 450px;
+    left: 200px;
+    border-radius: 30px;
+    border: none;
+    background-color: #00B4DC;
+    color: white;
+}
+.big_box{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 100px 150px;
+    gap: 30px;
+
+}
+
+.box_1{
+    width: 555px;
+    height: 275px;
+    background-color: #F4F6FA;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 30px 33px;
+}
+
+.title_img{
+    width: 180px;
+}
+
+.second_btn{
+    padding: 10px 30px;
+    margin-top: 80px;
+    border-radius: 30px;
+}
