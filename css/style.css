@@ -20,7 +20,6 @@
     display: flex;
     gap: 40px;
     text-decoration: none;
-
 }
 
 .box1 a{
@@ -55,7 +54,7 @@
 .heading1{
     position: absolute;
     padding-top: 200px;
-    padding-left: 200px;
+    padding-left: 150px;
 }
 
 .sup{
@@ -63,7 +62,7 @@
 }
 
 .images{
-    padding-left: 900px;
+    padding-left: 800px;
 }
 
 .sed{
@@ -71,7 +70,7 @@
     font-size: 25px;
     position: absolute;
     top: 340px;
-    left: 200px;
+    left: 150px;
 }
 
 .btn_btn{
@@ -85,11 +84,11 @@
     color: white;
 }
 .big_box{
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+ 
+    display: flex;
+    flex-wrap: wrap;
     padding: 100px 150px;
-    gap: 30px;
+    gap: 50px;
 
 }
 
@@ -112,4 +111,472 @@
     padding: 10px 30px;
     margin-top: 80px;
     border-radius: 30px;
+}
+
+.big_page{
+    background-color: #F4F6FA;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    overflow: hidden;
+    margin-bottom: 100px;
+}
+
+.imog{
+    width: 50%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.text_box{
+    width: 50%;
+    padding: 60px;
+}
+
+.sp{
+    color: #00B4DC;
+    font-size: 22px;
+}
+
+.h1_boxing{
+    font-size: 48px;
+    margin-top: 20px;
+    line-height: 60px;
+    width: 600px;
+}
+
+.p_boxing{
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 30px;
+    color: gray;
+    width: 600px;
+}
+
+.sup_btn{
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background-color: #00B4DC;
+    color: white;
+}
+
+
+
+
+.important_page{
+    margin-top: 100px;
+}
+
+.title_box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+
+}
+
+.important_h1{
+    font-size: 32px;
+    margin-right: auto;
+    justify-content:space-between;
+}
+
+.blue_line{
+    color: #00B4DC;
+    font-size: 40px;
+    margin-right: 15px;
+}
+
+.rows{
+    display: flex;
+    gap: 15px;
+}
+
+.row_div{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #F4F6FA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.company_box{
+    width: 100%;
+    background-color: white;
+    border: 2px solid #F4F6FA;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product_page{
+    margin-top: 100px;
+}
+
+.product_cards{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product_card{
+    width: 280px;
+    background-color: #F4F6FA;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+
+.product_img{
+    width: 100%;
+}
+
+.mini_text{
+    color: gray;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.product_h2{
+    font-size: 18px;
+    margin-top: 10px;
+    line-height: 28px;
+}
+
+.product_btn{
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background-color: #00B4DC;
+    color: white;
+}
+
+.footer_box{
+    margin-top: 100px;
+    background-color: #111;
+    color: white;
+}
+
+.footer_top{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 80px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer_logo{
+    width: 250px;
+}
+
+.footer_logo p{
+    margin-top: 20px;
+    line-height: 25px;
+    color: gray;
+}
+
+.footer_icons{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.footer_links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer_links a{
+    color: gray;
+}
+
+.footer_news p{
+    color: gray;
+    margin-top: 20px;
+}
+
+.input_box{
+    margin-top: 20px;
+    display: flex;
+}
+
+.input_box input{
+    padding: 12px;
+    width: 220px;
+    border: none;
+}
+
+.input_box button{
+    padding: 12px 20px;
+    border: none;
+    background-color: #00B4DC;
+    color: white;
+}
+
+.footer_bottom{
+    border-top: 1px solid gray;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    color: gray;
+}
+
+@media (max-width: 976px){
+
+    .box1,
+    .input,
+    .btn{
+        display: none;
+    }
+
+    .box_model{
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .page1{
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .heading1{
+        position: static;
+        font-size: 40px;
+    }
+
+    .sed{
+        position: static;
+        margin-top: 20px;
+        font-size: 18px;
+    }
+
+    .btn_btn{
+        position: static;
+        margin-top: 20px;
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+
+    .images{
+        width: 100%;
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .big_box{
+        padding: 50px 20px;
+    }
+
+    .box_1{
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .title_img{
+        width: 150px;
+    }
+
+    .second_btn{
+        padding: 10px 20px;
+        margin-top: 30px;
+    }
+
+    .big_page{
+        flex-direction: column;
+    }
+
+    .imog{
+        width: 100%;
+        height: auto;
+    }
+
+    .text_box{
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .h1_boxing{
+        width: 100%;
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    .p_boxing{
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .sup_btn{
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+    .company_box{
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .product_cards{
+        justify-content: center;
+    }
+
+    .product_card{
+        width: 100%;
+    }
+
+    .footer_top{
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .footer_bottom{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    .input_box{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .input_box input{
+        width: 100%;
+    }
+
+}
+
+
+
+
+
+
+@media (max-width: 768px){
+
+    .box_model{
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .box1{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .input{
+        width: 100%;
+    }
+
+    .page1{
+        padding: 50px 20px;
+    }
+
+    .heading1{
+        position: static;
+        font-size: 35px;
+    }
+
+    .sed{
+        position: static;
+        margin-top: 20px;
+        font-size: 18px;
+    }
+
+    .btn_btn{
+        position: static;
+        margin-top: 20px;
+    }
+
+    .images{
+        width: 100%;
+        padding-left: 0;
+        margin-top: 30px;
+    }
+
+    .big_box{
+        padding: 50px 20px;
+    }
+
+    .box_1{
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .big_page{
+        flex-direction: column;
+    }
+
+    .imog{
+        width: 100%;
+        height: auto;
+    }
+
+    .text_box{
+        width: 100%;
+        padding: 30px;
+    }
+
+    .h1_boxing{
+        width: 100%;
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    .p_boxing{
+        width: 100%;
+    }
+
+    .company_box{
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .product_cards{
+        justify-content: center;
+    }
+
+    .product_card{
+        width: 100%;
+    }
+
+    .footer_top{
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .footer_bottom{
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .input_box{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .input_box input{
+        width: 100%;
+    }
+
 }
